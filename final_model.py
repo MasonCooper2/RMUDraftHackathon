@@ -138,8 +138,7 @@ def run_qb():
     train = pd.read_csv(TRAIN_DIR / "QB_train.csv")
     test = pd.read_csv(TEST_DIR / "QB_Test.csv")
  
-    if "year" in train.columns:
-        train = train[train["year"] > 2014].copy()
+
  
     train["first_round"] = (train["round"] == 1).astype(int)
  
